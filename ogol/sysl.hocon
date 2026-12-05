@@ -9,7 +9,7 @@ package {
 }
 
 dependencies {
-  pico { git = "github.com/sysl-lang/pico", version = "0.1.2" }
+  pico { git = "github.com/sysl-lang/pico", version = "0.1.3" }
   ogol { git = "github.com/sysl-lang/ogol", version = "0.3.5" }
 }
 
